@@ -1,3 +1,3 @@
-first_name =  "zukhra"
-last_name = "azizova"
-print ("Меня зовут : " , last_name , first_name)
+first_name = input()
+last_name = input()
+print("Меня зовут:", last_name, first_name)
